@@ -1,10 +1,16 @@
 # atlas-093-downspout
 
-Huge experimental C++/DPF lab (~100 VST3s: syrinx, Turing, DDSP, SAM, Game of Life)
+**Twin syrinx** · Couple two birdlike voices through a shared airway.
+
+![Atlas 093 Twin syrinx CLAP editor with Trill, Syrinx, Chirp and Whistle controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [danja/downspout](https://github.com/danja/downspout) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Huge experimental C++/DPF lab (~100 VST3s: syrinx, Turing, DDSP, SAM, Game of Life)
 
 ## Download (Linux & macOS CLAP)
 
