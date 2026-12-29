@@ -2,13 +2,13 @@
 
 **Twin syrinx** · Couple two birdlike voices through a shared airway.
 
-![Atlas 093 Twin syrinx CLAP editor with Trill, Syrinx, Chirp and Whistle controls](docs/screenshot.png)
+![Atlas 093 Twin syrinx Playroom CLAP editor with Trill, Syrinx, Chirp and Whistle controls](docs/screenshot.png)
 
 [More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
-Built from [danja/downspout](https://github.com/danja/downspout) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+Built from [danja/downspout](https://github.com/danja/downspout) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Playroom UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
 
 Upstream project description — Huge experimental C++/DPF lab (~100 VST3s: syrinx, Turing, DDSP, SAM, Game of Life)
 
@@ -19,16 +19,20 @@ Prebuilt CLAP binaries are published on the [Releases](https://github.com/offlin
 - **Linux (`x86_64`)**: `atlas-093-downspout-linux-x86_64.clap.tar.gz` — extract `atlas-093-downspout.clap` to `~/.clap/`
 - **macOS (`arm64`)**: `atlas-093-downspout-macos-arm64.clap.tar.gz` — extract `atlas-093-downspout.clap` bundle to `~/Library/Audio/Plug-Ins/CLAP/`
 
+## Editor
+
+The **Playroom** panel uses GEDK’s native controls. Drag vertically to adjust a macro, hold Shift for finer changes, scroll to step, or right-click to restore its default.
+
 ## Build from Source
 
-Requires Rust (edition 2024) and [GEDK](https://github.com/offlineartisan/gedk):
+Use Rust 1.95+ and the [Atlas build kit](https://github.com/offlineartisan/gedk-atlas/tree/6544bfecb5038a3be0ee7e4e5ea670ba800785c5/build-kit) for the matching GEDK controls, DSP and fonts. From this checkout, run
 
 ```bash
-ATLAS_DEVICE_ID=93 cargo build --release --no-default-features --features clap
+git clone --depth 1 https://github.com/offlineartisan/gedk-atlas.git ../gedk-atlas
+bash ../gedk-atlas/build-kit/build.sh .
 ```
 
-On Linux, copy `target/release/libatlas_093_downspout.so` to `atlas-093-downspout.clap`.
-On macOS, package `target/release/libatlas_093_downspout.dylib` into `atlas-093-downspout.clap/Contents/MacOS/atlas-093-downspout`.
+The native CLAP file or Apple Silicon bundle is written to `dist/`. Mac builds are ad hoc signed.
 
 ## Built With
 
