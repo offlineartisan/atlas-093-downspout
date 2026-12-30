@@ -1,6 +1,6 @@
 [package]
 name = "atlas-093-downspout"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Huge experimental C++/DPF lab (~100 VST3s: syrinx, Turing, DDSP, SAM, Game of Life)"
